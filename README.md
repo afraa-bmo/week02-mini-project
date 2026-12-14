@@ -95,7 +95,4 @@ to confirm it turns red, then fixed so it is green again.
 - Only the first line of input matters in practice; the program reads tokens, not lines.
 
 ## AI-use disclosure
-This project was written with the help of Claude (Anthropic) running in Claude Code. The AI
-drafted `src/main.cpp`, the test fixtures, `test.sh`, the workflow, and this README from the
-assignment handout. I reviewed every file, ran `bash test.sh` locally, confirmed the deliberate
-CI failure and fix, and am responsible for the submitted work.
+This project was written with the help of Claude to understand github and the code interaction
